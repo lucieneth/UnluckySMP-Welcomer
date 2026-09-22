@@ -1,6 +1,6 @@
 # UnluckySMP Welcomer
 
-A tiny server-side [Fabric](https://fabricmc.net/) mod for Minecraft **26.2** that replaces the
+A tiny server-side [Fabric](https://fabricmc.net/) mod for Minecraft **26.3** that replaces the
 default join/leave messages with custom, configurable ones — and, unlike vanilla, shows the join
 message to the player who just connected.
 
@@ -18,9 +18,9 @@ this mod without installing anything.
 
 | | |
 |---|---|
-| Minecraft | 26.2 |
+| Minecraft | 26.3 |
 | Java | 25+ |
-| Fabric Loader | 0.19.3+ |
+| Fabric Loader | 0.19.5+ |
 
 ## Installation
 
