@@ -4,6 +4,7 @@ import com.mojang.brigadier.CommandDispatcher;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.ChatFormatting;
 import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.commands.CommandPermissionLevels;
 import net.minecraft.commands.Commands;
 import net.minecraft.network.chat.Component;
 
@@ -18,7 +19,7 @@ public final class WelcomerCommand {
 					return 1;
 				})
 				.then(Commands.literal("reload")
-						.requires(Commands.hasPermission(Commands.LEVEL_GAMEMASTERS))
+						.requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_GAMEMASTERS))
 						.executes(ctx -> {
 							UnluckySMPWelcomer.CONFIG = WelcomerConfig.load();
 							ctx.getSource().sendSuccess(
